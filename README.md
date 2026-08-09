@@ -295,8 +295,12 @@ docker-compose up --build
 
 MIT
 
+## Support
+
+If you like seeing this kind of thing get built and shared, [donations are always welcome](https://www.alexcoulombepresents.com/support) — they buy hardware, render time, and the freedom to keep giving most of this away.
+
 ---
 
 <p align="center">
-  Built by <a href="https://agilelens.com">Agile Lens</a> for the <a href="https://ci.computer">CI.computer</a> Companion Marketplace
+  Built by <a href="https://github.com/ibrews">Alex Coulombe Presents</a> for the <a href="https://ci.computer">CI.computer</a> Companion Marketplace
 </p>
